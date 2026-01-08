@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我們提供夏威夷旅游租界服務，例如：衝浪板 車子 帳篷等等。">
+    <meta name="robots" content="index,follow">
+
+    <!-- google font setting -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>夏威夷旅游租界服務 | 夏威夷最方便快速的旅游出租服務網站</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">回首頁</a></li>
+                <li><a href="aboutus.html">關於我們</a></li>
+                <li><a href="login.html">會員登入</a></li>
+                <li><a href="contactus.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="delivery-info-container">
+            <div class="delivery-header">
+                <h1>快速運送服務 (Express Delivery)</h1>
+                <p>我們致力於提供夏威夷群島最快速、可靠的租借品運送服務，確保您的旅程順暢無阻。</p>
+            </div>
+
+            <div class="delivery-guarantee">
+                <span class="icon">🚀</span>
+                <h2>一個工作天內快速送達</h2>
+                <p>我們承諾在您下訂後的<strong>一個工作天之内</strong>，將您所訂購的物品送達指定地點！</p>
+            </div>
+
+            <div class="delivery-coverage">
+                <span class="icon">🏝️</span>
+                <h2>全夏威夷群島境內適用</h2>
+                <p>無論您位於歐胡島 (Oahu)、大島 (Big Island)、茂宜島 (Maui) 還是可愛島 (Kauai)，我們的專業運送服務均可涵蓋。</p>
+                <p>您放心訂購，我們專業達！</p>
+
+                <h3>服務流程簡介：</h3>
+                <ul>
+                    <li><strong>線上預訂：</strong> 在網站上選擇您需要的裝備與租期。</li>
+                    <li><strong>確認訂單：</strong> 我們在數小時內確認庫存並處理訂單。</li>
+                    <li><strong>快速運送：</strong> 於指定日期前一個工作天內送達您的飯店或民宿。</li>
+                    <li><strong>輕鬆歸還：</strong> 行程結束後，我們會到原地點取回物品。</li>
+                </ul>
+            </div>
+
+            <div class="call-to-action-delivery">
+                <p>準備好輕鬆享受您的夏威夷假期了嗎？</p>
+                <a href="login.html">立即預訂您的租借裝備</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="links">
+            <a href="https://www.facebook.com/?locale=zh_TW"><img src="./Icons/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="./Icons/instagram.svg" alt="instagram"></a>
+            <a href="https://x.com/"><img src="./Icons/twitter.svg" alt="twitter"></a>
+            <a href="https://www.youtube.com/"><img src="./Icons/youtube.svg" alt="youtube"></a>
+        </section>
+    </footer>
+</body>
+<script>
+    let header = document.querySelector("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY != 0) {
+            header.style.boxShadow = "3px 3px 5px 1px #757474";
+        } else {
+            header.style.boxShadow = "none";
+        }
+    })
+
+</script>
+
+</html>

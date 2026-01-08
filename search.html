@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我們提供夏威夷旅游租界服務，例如：衝浪板 車子 帳篷等等。">
+    <meta name="robots" content="index,follow">
+
+    <!-- google font setting -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>夏威夷旅游租界服務 | 夏威夷最方便快速的旅游出租服務網站</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">回首頁</a></li>
+                <li><a href="aboutus.html">關於我們</a></li>
+                <li><a href="login.html">會員登入</a></li>
+                <li><a href="contactus.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="search-page-container">
+            <div class="search-header">
+                <h1>線上搜尋與商品目錄</h1>
+                <p>探索我們超過 3000 種高品質的夏威夷租借商品，從衝浪板到嬰兒推車，應有盡有！</p>
+            </div>
+
+            <!-- 搜尋介面區塊 -->
+            <div class="search-bar-wrapper">
+                <form action="/search" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="輸入關鍵字搜尋 (例如: 浮潛面罩, 帳篷, 汽車)">
+                    <select name="category">
+                        <option value="all">所有分類</option>
+                        <option value="water-sports">水上運動用品</option>
+                        <option value="camping">露營用品</option>
+                        <option value="baby-gear">嬰兒/兒童用品</option>
+                        <option value="transportation">交通工具</option>
+                        <!-- ... 其他分類 ... -->
+                    </select>
+                    <button type="submit">搜尋商品</button>
+                </form>
+            </div>
+
+            <!-- 商品資訊強調區塊 -->
+            <div class="product-highlight-wrapper">
+                <div class="highlight-card">
+                    <span class="icon">📦</span>
+                    <h3>種類多樣</h3>
+                    <p>超過 <strong>3000 樣商品</strong>可以租借，滿足您所有旅遊需求。</p>
+                </div>
+                <div class="highlight-card">
+                    <span class="icon">✅</span>
+                    <h3>品質保證</h3>
+                    <p>所有商品均通過嚴格品質篩檢，保證您拿到的商品絕對滿意。</p>
+                </div>
+            </div>
+
+            <!-- 模擬搜尋結果列表 -->
+            <div class="search-results-list">
+                <h2>精選推薦商品</h2>
+                <!-- 這裡應該由後端動態生成商品卡片 -->
+                <div class="product-item">衝浪板 (長板 9'0")</div>
+                <div class="product-item">GoPro Hero 10 運動相機</div>
+                <div class="product-item">雙人遮陽沙灘椅組</div>
+                <div class="product-item">兒童汽車座椅 (新生兒適用)</div>
+                <div class="product-item">專業浮潛三寶 (面鏡/呼吸管/蛙鞋)</div>
+                <!-- ... 更多商品 ... -->
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="links">
+            <a href="https://www.facebook.com/?locale=zh_TW"><img src="./Icons/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="./Icons/instagram.svg" alt="instagram"></a>
+            <a href="https://x.com/"><img src="./Icons/twitter.svg" alt="twitter"></a>
+            <a href="https://www.youtube.com/"><img src="./Icons/youtube.svg" alt="youtube"></a>
+        </section>
+    </footer>
+</body>
+<script>
+    let header = document.querySelector("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY != 0) {
+            header.style.boxShadow = "3px 3px 5px 1px #757474";
+        } else {
+            header.style.boxShadow = "none";
+        }
+    })
+
+</script>
+</html>

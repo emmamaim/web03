@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我們提供夏威夷旅游租界服務，例如：衝浪板 車子 帳篷等等。">
+    <meta name="robots" content="index,follow">
+
+    <!-- google font setting -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>夏威夷旅游租界服務 | 夏威夷最方便快速的旅游出租服務網站</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">回首頁</a></li>
+                <li><a href="aboutus.html">關於我們</a></li>
+                <li><a href="login.html">會員登入</a></li>
+                <li><a href="contactus.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="payment-info-container">
+            <div class="payment-header">
+                <h1>付款資訊 (Payment Information)</h1>
+                <p>我們提供多種彈性且安全的付款方式，讓您輕鬆完成租借預訂。</p>
+            </div>
+
+            <div class="payment-options">
+                <h2>付款方便，選擇多樣</h2>
+                <p>為了滿足不同客戶的需求，我們接受以下多種熱門付款方式：</p>
+
+                <div class="payment-methods-grid">
+                    <div class="method-card">
+                        <span class="icon">💳</span>
+                        <h3>信用卡 / 現金卡</h3>
+                        <p>支援所有主流信用卡 (Visa, Mastercard, Amex, JCB等)，最快、最安全的方式。</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="icon">💵</span>
+                        <h3>現金支付</h3>
+                        <p>若您選擇在夏威夷當地取貨或由我們專人送達時，可選擇現金支付。</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="icon">🏦</span>
+                        <h3>銀行轉賬</h3>
+                        <p>接受國內外銀行轉賬，適合大額訂單或企業客戶。</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="icon">📱</span>
+                        <h3>行動支付 / 其他方式</h3>
+                        <p>支援 Apple Pay、Google Pay 及其他當地熱門電子支付方式。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="payment-learn-more">
+                <p>想了解更多詳細的付款流程、手續費資訊或選擇最適合您的付款方式嗎？</p>
+                <a href="login.html">查看所有付款方式詳情 (了解更多)</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="links">
+            <a href="https://www.facebook.com/?locale=zh_TW"><img src="./Icons/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="./Icons/instagram.svg" alt="instagram"></a>
+            <a href="https://x.com/"><img src="./Icons/twitter.svg" alt="twitter"></a>
+            <a href="https://www.youtube.com/"><img src="./Icons/youtube.svg" alt="youtube"></a>
+        </section>
+    </footer>
+</body>
+<script>
+    let header = document.querySelector("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY != 0) {
+            header.style.boxShadow = "3px 3px 5px 1px #757474";
+        } else {
+            header.style.boxShadow = "none";
+        }
+    })
+
+</script>
+
+</html>

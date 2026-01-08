@@ -1,0 +1,1003 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+/* scrollbar /
+/ width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #09777d;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: normal;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: white;
+    // box-shadow: 3px 3px 5px 1px #757474;
+
+    div.logo {
+        display: flex;
+        align-items: center;
+        flex: 5 1 400px;
+        margin-left: 2rem;
+
+        img {
+            width: 6vw;
+            height: 6vw;
+        }
+    }
+
+    nav {
+        flex: 2 1 400px;
+
+        ul {
+            display: flex;
+            list-style-type: none;
+            justify-content: space-around;
+
+            li {
+                a {
+                    color: #09777d;
+                    text-decoration: none;
+                    font-size: 1.35rem;
+                }
+            }
+        }
+    }
+}
+
+main {
+    section.backImage {
+        min-height: 90vh;
+        width: 100%;
+        background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        z-index: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+
+        div.filter {
+            background-color: rgba(0, 0, 0, 0.2);
+            width: 100%;
+            min-height: 90vh;
+            position: absolute;
+            top: 0;
+            z-index: -1;
+        }
+
+        h3 {
+            font-size: 3.5rem;
+            color: white;
+            margin: 2rem 0rem;
+        }
+
+        button.start {
+            background-color: #3bd0e5;
+            padding: 0.75rem 1.5rem;
+            font-size: 1.5rem;
+            color: white;
+            border: none;
+            border-radius: 1rem;
+            cursor: pointer;
+            a{
+                text-decoration: none;
+                color: white;
+            }
+        }
+    }
+
+    section.second {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        h2 {
+            font-size: 2rem;
+            margin: 2rem 0rem;
+        }
+
+        section.cards {
+            display: flex;
+            /* border: 2px solid red; */
+            width: 80%;
+            min-height: 80vh;
+            flex-wrap: wrap;
+
+            div.card {
+                // border: 2px solid blue;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-around;
+                padding: 1rem;
+                flex: 1 1 300px;
+
+                h4 {
+                    font-size: 2rem;
+                    margin: 1rem 0rem;
+                }
+
+                p {
+                    font-size: 1.25rem;
+                }
+
+                a {
+                    text-decoration: none;
+                    padding: 1rem 1.5rem;
+                    background-color: #09777d;
+                    color: white;
+                    font-size: 1.25rem;
+                    margin: 1rem 0rem;
+                }
+
+                div.image-container {
+                    overflow: hidden;
+                    width: 15vw;
+                    height: 15vw;
+                    border-radius: 50%;
+
+                    img {
+                        width: 15vw;
+                        height: 15vw;
+                        border-radius: 50%;
+                        transition: all 0.2s;
+                        // margin: 1rem 0rem;
+                    }
+
+                    img:hover {
+                        transform: scale(1.2);
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 40vh;
+    justify-content: space-around;
+    background-color: rgb(207, 207, 207);
+
+    div.logo {
+        display: flex;
+        align-items: center;
+
+        img {
+            width: 6vw;
+            height: 6vw;
+        }
+    }
+
+    nav {
+        width: 30%;
+
+        ul {
+            display: flex;
+            list-style-type: none;
+            width: 100%;
+            justify-content: space-around;
+            flex-wrap: wrap;
+
+            li {
+                flex-basis: 100px;
+
+                a {
+                    color: #fff;
+                    text-decoration: none;
+                    font-style: 1.35rem;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+
+    section.links {
+        a {
+            margin: 0rem 1rem;
+
+            img {
+                width: 5vw;
+                height: 5vw;
+            }
+        }
+    }
+}
+
+//關於我們
+div.aboutus {
+    background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 2;
+    color: #333;
+    padding: 30px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #007BFF;
+
+    h1 {
+        color: #09777d;
+        font-weight: bolder;
+    }
+
+    h2 {
+        color: #4b3792;
+        font-size: 1.5rem;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        font-weight: bold;
+    }
+
+    ul {
+        list-style-type: none;
+        /* 移除點符號 */
+        padding-left: 0;
+        margin-bottom: 20px;
+        width: 75vw;
+
+        li {
+            background: #bbd2e9;
+            /* 淺灰色背景 */
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            /* 增加一個自訂的列表圖示 (例如藍色小勾) */
+            padding-left: 40px;
+            position: relative;
+            width: auto;
+
+            ::before {
+                content: '🌴';
+                /* 使用棕櫚樹 emoji 或您網站的圖示 */
+                position: absolute;
+                left: 15px;
+                top: 35px;
+                transform: translateY(-50%);
+                color: #28a745;
+                /* 綠色 */
+                font-size: 1.2rem;
+
+            }
+        }
+
+    }
+
+    p {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+}
+
+//聯係我們
+div.contactus {
+    background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 40px auto;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 40px auto;
+    padding: 30px;
+    /* 增加內距 */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    /* 增加陰影深度 */
+    max-width: 900px;
+    /* 調整為更窄的寬度 */
+
+    h1 {
+        color: #007BFF;
+        /* 主標題使用清新的海洋藍 */
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 2.2rem;
+        text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+    }
+
+    p {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+        font-size: 1rem;
+    }
+
+    .contact-info-wrapper {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+
+        .contact-details {
+            background-color: rgba(233, 185, 130, 0.555);
+            /* 柔和的白色半透明背景 */
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            min-width: 250px;
+            flex: 2;
+
+            h2 {
+                color: #0056b3;
+                /* 副標題使用深藍色 */
+                border-bottom: 1px solid #B0E0E6;
+                /* 淺藍色裝飾線 */
+                padding-bottom: 10px;
+                margin-top: 20px;
+                font-size: 1.5rem;
+            }
+
+            h2:first-of-type {
+                margin-top: 0;
+            }
+
+            .info-item {
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+
+                .icon {
+                    margin-right: 10px;
+                    font-size: 1.2rem;
+                    color: #007BFF;
+                }
+
+                a {
+                    color: #FF5733;
+                    /* 使用溫暖的橘色作為強調連結色 */
+                    text-decoration: none;
+                    font-weight: bold;
+                    transition: color 0.3s;
+                }
+
+                a:hover {
+                    color: #e04e2e;
+                }
+            }
+
+            ul {
+                list-style-type: none;
+                padding-left: 0;
+                margin-top: 10px;
+
+                li {
+                    margin-bottom: 5px;
+                    color: #333;
+                }
+            }
+        }
+
+        .contact-form {
+            flex: 1;
+            /* 調整為柔和的沙灘米色，與海洋藍和諧搭配 */
+            background-color: rgba(245, 245, 220, 0.95);
+            /* Beige 的半透明版本 */
+            padding: 25px;
+            border-radius: 8px;
+
+            h2 {
+                color: #0056b3;
+                margin-bottom: 20px;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 8px;
+                font-weight: bold;
+                color: #555;
+            }
+
+            .contact-form input[type="text"],
+            .contact-form input[type="email"],
+            .contact-form textarea {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                box-sizing: border-box;
+                font-family: inherit;
+                background-color: #fff;
+            }
+
+            button {
+                background-color: #28a745;
+                /* 使用清新的綠色作為行動呼籲按鈕 */
+                color: white;
+                padding: 12px 20px;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                width: 100%;
+                font-size: 1.1rem;
+                font-weight: bold;
+                transition: background-color 0.3s;
+            }
+
+            button:hover {
+                background-color: #218838;
+            }
+        }
+
+
+    }
+
+
+
+}
+
+//注冊登錄
+.form-container {
+    max-width: 450px;
+    /* 寬度較窄，適合表單 */
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.95);
+
+    /* 半透明白色背景 */
+    h1 {
+        color: #007BFF;
+        /* 海洋藍 */
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-family: inherit;
+        font-size: 1rem;
+    }
+
+    button {
+        background-color: #28a745;
+        /* 清新的綠色按鈕 */
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        width: 100%;
+        font-size: 1.1rem;
+        font-weight: bold;
+        transition: background-color 0.3s;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background-color: #218838;
+    }
+
+    .switch-form-link {
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 0.9rem;
+
+        a {
+            color: #FF5733;
+            /* 強調橘色連結 */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    }
+
+}
+
+//運輸地點
+.delivery-info-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Noto Sans TC', Helvetica, Arial, sans-serif;
+
+    h1 {
+        color: #007BFF;
+        /* 海洋藍 */
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 2.5rem;
+    }
+
+    p {
+        text-align: center;
+        margin-bottom: 40px;
+        color: #555;
+        font-size: 1.1rem;
+    }
+
+    .delivery-guarantee,
+    .delivery-coverage {
+        background-color: #f1f8ff;
+        /* 淺藍色背景 */
+        padding: 25px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        border: 1px solid #B0E0E6;
+
+        .icon {
+            font-size: 3rem;
+            display: block;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #0056b3;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        p {
+            text-align: center;
+            color: #333;
+            font-size: 1rem;
+        }
+
+        .delivery-coverage {
+            h3 {
+                color: #007BFF;
+                margin-top: 25px;
+                margin-bottom: 10px;
+                border-bottom: 1px dashed #B0E0E6;
+                padding-bottom: 5px;
+
+                ul {
+                    list-style-type: none;
+                    padding-left: 0;
+
+                    li {
+                        background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="www.w3.org" width="16" height="16" viewBox="0 0 24 24" fill="%2328a745"><path d="M9 16.2l-3.5-3.5a.98.98 0 0 1 0-1.4c.6-.6 1.5-.6 2.1 0l2.4 2.4L17.9 6a.98.98 0 0 1 1.4 0c.6.6.6 1.5 0 2.1l-8 8c-.4.4-.9.6-1.4.6-.5 0-1-.2-1.4-.6z"/></svg>') no-repeat left center;
+                        background-size: 16px;
+                        padding-left: 25px;
+                        margin-bottom: 8px;
+                    }
+                }
+
+            }
+
+        }
+    }
+
+    .call-to-action-delivery {
+        text-align: center;
+        margin-top: 40px;
+        padding: 20px;
+        background-color: #e9ecef;
+        /* 淺灰色背景 */
+        border-radius: 8px;
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        a {
+            background-color: #FF5733;
+            /* 搶眼的橘紅色按鈕 */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: #e04e2e;
+        }
+    }
+}
+
+//付款信息
+.payment-info-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Noto Sans TC', Helvetica, Arial, sans-serif;
+
+    .payment-header {
+        h1 {
+            color: #007BFF;
+            /* 海洋藍 */
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #555;
+            font-size: 1.1rem;
+        }
+    }
+
+    .payment-options {
+        h2 {
+            color: #0056b3;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .payment-methods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+
+            .method-card {
+                background-color: #f1f8ff;
+                /* 淺藍色背景 */
+                padding: 20px;
+                border-radius: 8px;
+                text-align: center;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+                transition: transform 0.3s;
+
+                .icon {
+                    font-size: 2.5rem;
+                    display: block;
+                    margin-bottom: 10px;
+                    color: #007BFF;
+                }
+
+                h3 {
+                    color: #333;
+                    margin-bottom: 10px;
+                }
+
+                p {
+                    font-size: 0.9rem;
+                    color: #555;
+                }
+            }
+
+            .method-card:hover {
+                transform: translateY(-5px);
+            }
+        }
+    }
+
+    .payment-options>p {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .payment-learn-more {
+        text-align: center;
+        margin-top: 40px;
+        padding: 20px;
+        background-color: #e9ecef;
+        /* 淺灰色背景 */
+        border-radius: 8px;
+
+        p {
+            font-size: 1.1rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        a {
+            background-color: #FF5733;
+            /* 搶眼的橘紅色按鈕 */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: #e7aa9d;
+        }
+    }
+}
+
+//商品搜尋
+.search-page-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Noto Sans TC', Helvetica, Arial, sans-serif;
+
+    .search-header {
+        h1 {
+            color: #007BFF;
+            /* 海洋藍 */
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #555;
+            font-size: 1.1rem;
+        }
+    }
+
+    .search-bar-wrapper {
+        .search-form {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            padding: 15px;
+            background-color: #f1f8ff;
+            /* 淺藍色背景 */
+            border-radius: 8px;
+
+            input,
+            select,
+            button {
+                padding: 10px 15px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                font-family: inherit;
+                font-size: 1rem;
+            }
+
+            input {
+                flex-grow: 2;
+                /* 輸入框佔用較多空間 */
+                min-width: 200px;
+            }
+
+            select {
+                flex-grow: 1;
+            }
+
+            button {
+                flex-grow: 0;
+                background-color: #28a745;
+                /* 綠色按鈕 */
+                color: white;
+                cursor: pointer;
+                border: none;
+                transition: background-color 0.3s;
+            }
+
+            button:hover {
+                background-color: #218838;
+            }
+        }
+    }
+
+    .product-highlight-wrapper {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 40px;
+
+        .highlight-card {
+            flex: 1;
+            background-color: #e9ecef;
+            /* 淺灰色背景 */
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #FF5733;
+
+            /* 橘色強調線 */
+            .icon {
+                font-size: 2rem;
+                margin-bottom: 10px;
+            }
+
+            h3 {
+                color: #333;
+                margin-bottom: 10px;
+            }
+        }
+    }
+
+    .search-results-list {
+        h2 {
+            color: #0056b3;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .product-item {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            background-color: #fafafa;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .product-item:hover {
+            background-color: #f1f8ff;
+        }
+    }
+}
+
+@media screen and (max-width:550px) {
+    header {
+        div.logo {
+            margin-left: 0.5rem;
+
+            img {
+                width: 15vw;
+                height: 15vw;
+            }
+        }
+    }
+
+    .form-container {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+
+    footer {
+        div.logo {
+            img {
+                width: 15vw;
+                height: 15vw;
+            }
+        }
+
+        section.links {
+            margin-top: 1rem;
+
+            a {
+                img {
+                    width: 10vw;
+                    height: 10vw;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:700px) {
+    main {
+        section.second {
+            section.cards {
+                div.card {
+                    div.image-container {
+                        width: 40vw;
+                        height: 40vw;
+
+                        img {
+                            width: 40vw;
+                            height: 40vw;
+                        }
+                    }
+
+                }
+            }
+        }
+
+        .contactus {
+            .contact-info-wrapper {
+                flex-direction: column;
+            }
+        }
+
+        .delivery-info-container {
+            padding: 20px;
+            margin: 20px 10px;
+
+            .delivery-header {
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+        }
+
+        .payment-info-container {
+            padding: 20px;
+            margin: 20px 10px;
+
+            .payment-header {
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+        }
+
+        .search-page-container {
+            padding: 20px;
+            margin: 20px 10px;
+
+            .search-bar-wrapper {
+                .search-form {
+                    flex-direction: column;
+
+                    input,
+                    select,
+                    button {
+                        width: 100%;
+                    }
+                }
+            }
+
+            .product-highlight-wrapper {
+                flex-direction: column;
+            }
+        }
+
+    }
+}

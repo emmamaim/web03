@@ -1,0 +1,828 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+/* scrollbar /
+/ width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #09777d;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background-color: white;
+}
+header div.logo {
+  display: flex;
+  align-items: center;
+  flex: 5 1 400px;
+  margin-left: 2rem;
+}
+header div.logo img {
+  width: 6vw;
+  height: 6vw;
+}
+header nav {
+  flex: 2 1 400px;
+}
+header nav ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-around;
+}
+header nav ul li a {
+  color: #09777d;
+  text-decoration: none;
+  font-size: 1.35rem;
+}
+
+main section.backImage {
+  min-height: 90vh;
+  width: 100%;
+  background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+main section.backImage div.filter {
+  background-color: rgba(0, 0, 0, 0.2);
+  width: 100%;
+  min-height: 90vh;
+  position: absolute;
+  top: 0;
+  z-index: -1;
+}
+main section.backImage h3 {
+  font-size: 3.5rem;
+  color: white;
+  margin: 2rem 0rem;
+}
+main section.backImage button.start {
+  background-color: #3bd0e5;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.5rem;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+main section.backImage button.start a {
+  text-decoration: none;
+  color: white;
+}
+main section.second {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+main section.second h2 {
+  font-size: 2rem;
+  margin: 2rem 0rem;
+}
+main section.second section.cards {
+  display: flex;
+  /* border: 2px solid red; */
+  width: 80%;
+  min-height: 80vh;
+  flex-wrap: wrap;
+}
+main section.second section.cards div.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 1rem;
+  flex: 1 1 300px;
+}
+main section.second section.cards div.card h4 {
+  font-size: 2rem;
+  margin: 1rem 0rem;
+}
+main section.second section.cards div.card p {
+  font-size: 1.25rem;
+}
+main section.second section.cards div.card a {
+  text-decoration: none;
+  padding: 1rem 1.5rem;
+  background-color: #09777d;
+  color: white;
+  font-size: 1.25rem;
+  margin: 1rem 0rem;
+}
+main section.second section.cards div.card div.image-container {
+  overflow: hidden;
+  width: 15vw;
+  height: 15vw;
+  border-radius: 50%;
+}
+main section.second section.cards div.card div.image-container img {
+  width: 15vw;
+  height: 15vw;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+main section.second section.cards div.card div.image-container img:hover {
+  transform: scale(1.2);
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 40vh;
+  justify-content: space-around;
+  background-color: rgb(207, 207, 207);
+}
+footer div.logo {
+  display: flex;
+  align-items: center;
+}
+footer div.logo img {
+  width: 6vw;
+  height: 6vw;
+}
+footer nav {
+  width: 30%;
+}
+footer nav ul {
+  display: flex;
+  list-style-type: none;
+  width: 100%;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+footer nav ul li {
+  flex-basis: 100px;
+}
+footer nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-style: 1.35rem;
+  font-weight: 600;
+}
+footer section.links a {
+  margin: 0rem 1rem;
+}
+footer section.links a img {
+  width: 5vw;
+  height: 5vw;
+}
+
+div.aboutus {
+  background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 2;
+  color: #333;
+  padding: 30px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #007BFF;
+}
+div.aboutus h1 {
+  color: #09777d;
+  font-weight: bolder;
+}
+div.aboutus h2 {
+  color: #4b3792;
+  font-size: 1.5rem;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+div.aboutus ul {
+  list-style-type: none;
+  /* 移除點符號 */
+  padding-left: 0;
+  margin-bottom: 20px;
+  width: 75vw;
+}
+div.aboutus ul li {
+  background: #bbd2e9;
+  /* 淺灰色背景 */
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 5px;
+  /* 增加一個自訂的列表圖示 (例如藍色小勾) */
+  padding-left: 40px;
+  position: relative;
+  width: auto;
+}
+div.aboutus ul li ::before {
+  content: "🌴";
+  /* 使用棕櫚樹 emoji 或您網站的圖示 */
+  position: absolute;
+  left: 15px;
+  top: 35px;
+  transform: translateY(-50%);
+  color: #28a745;
+  /* 綠色 */
+  font-size: 1.2rem;
+}
+div.aboutus p {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+div.contactus {
+  background-image: url(/web03/Pictures/pexels-photo-416676.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 40px auto;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 40px auto;
+  padding: 30px;
+  /* 增加內距 */
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  /* 增加陰影深度 */
+  max-width: 900px;
+  /* 調整為更窄的寬度 */
+}
+div.contactus h1 {
+  color: #007BFF;
+  /* 主標題使用清新的海洋藍 */
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.2rem;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+div.contactus p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 1rem;
+}
+div.contactus .contact-info-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+div.contactus .contact-info-wrapper .contact-details {
+  background-color: rgba(233, 185, 130, 0.555);
+  /* 柔和的白色半透明背景 */
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 250px;
+  flex: 2;
+}
+div.contactus .contact-info-wrapper .contact-details h2 {
+  color: #0056b3;
+  /* 副標題使用深藍色 */
+  border-bottom: 1px solid #B0E0E6;
+  /* 淺藍色裝飾線 */
+  padding-bottom: 10px;
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+div.contactus .contact-info-wrapper .contact-details h2:first-of-type {
+  margin-top: 0;
+}
+div.contactus .contact-info-wrapper .contact-details .info-item {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+div.contactus .contact-info-wrapper .contact-details .info-item .icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: #007BFF;
+}
+div.contactus .contact-info-wrapper .contact-details .info-item a {
+  color: #FF5733;
+  /* 使用溫暖的橘色作為強調連結色 */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+div.contactus .contact-info-wrapper .contact-details .info-item a:hover {
+  color: #e04e2e;
+}
+div.contactus .contact-info-wrapper .contact-details ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+div.contactus .contact-info-wrapper .contact-details ul li {
+  margin-bottom: 5px;
+  color: #333;
+}
+div.contactus .contact-info-wrapper .contact-form {
+  flex: 1;
+  /* 調整為柔和的沙灘米色，與海洋藍和諧搭配 */
+  background-color: rgba(245, 245, 220, 0.95);
+  /* Beige 的半透明版本 */
+  padding: 25px;
+  border-radius: 8px;
+}
+div.contactus .contact-info-wrapper .contact-form h2 {
+  color: #0056b3;
+  margin-bottom: 20px;
+}
+div.contactus .contact-info-wrapper .contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+div.contactus .contact-info-wrapper .contact-form .contact-form input[type=text],
+div.contactus .contact-info-wrapper .contact-form .contact-form input[type=email],
+div.contactus .contact-info-wrapper .contact-form .contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: inherit;
+  background-color: #fff;
+}
+div.contactus .contact-info-wrapper .contact-form button {
+  background-color: #28a745;
+  /* 使用清新的綠色作為行動呼籲按鈕 */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+div.contactus .contact-info-wrapper .contact-form button:hover {
+  background-color: #218838;
+}
+
+.form-container {
+  max-width: 450px;
+  /* 寬度較窄，適合表單 */
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.95);
+  /* 半透明白色背景 */
+}
+.form-container h1 {
+  color: #007BFF;
+  /* 海洋藍 */
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+.form-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+.form-container input[type=text],
+.form-container input[type=email],
+.form-container input[type=password] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.form-container button {
+  background-color: #28a745;
+  /* 清新的綠色按鈕 */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+.form-container button:hover {
+  background-color: #218838;
+}
+.form-container .switch-form-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+.form-container .switch-form-link a {
+  color: #FF5733;
+  /* 強調橘色連結 */
+  text-decoration: none;
+  font-weight: bold;
+}
+.form-container .switch-form-link a:hover {
+  text-decoration: underline;
+}
+
+.delivery-info-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Noto Sans TC", Helvetica, Arial, sans-serif;
+}
+.delivery-info-container h1 {
+  color: #007BFF;
+  /* 海洋藍 */
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+.delivery-info-container p {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #555;
+  font-size: 1.1rem;
+}
+.delivery-info-container .delivery-guarantee,
+.delivery-info-container .delivery-coverage {
+  background-color: #f1f8ff;
+  /* 淺藍色背景 */
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border: 1px solid #B0E0E6;
+}
+.delivery-info-container .delivery-guarantee .icon,
+.delivery-info-container .delivery-coverage .icon {
+  font-size: 3rem;
+  display: block;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.delivery-info-container .delivery-guarantee h2,
+.delivery-info-container .delivery-coverage h2 {
+  color: #0056b3;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.delivery-info-container .delivery-guarantee p,
+.delivery-info-container .delivery-coverage p {
+  text-align: center;
+  color: #333;
+  font-size: 1rem;
+}
+.delivery-info-container .delivery-guarantee .delivery-coverage h3,
+.delivery-info-container .delivery-coverage .delivery-coverage h3 {
+  color: #007BFF;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #B0E0E6;
+  padding-bottom: 5px;
+}
+.delivery-info-container .delivery-guarantee .delivery-coverage h3 ul,
+.delivery-info-container .delivery-coverage .delivery-coverage h3 ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+.delivery-info-container .delivery-guarantee .delivery-coverage h3 ul li,
+.delivery-info-container .delivery-coverage .delivery-coverage h3 ul li {
+  background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="www.w3.org" width="16" height="16" viewBox="0 0 24 24" fill="%2328a745"><path d="M9 16.2l-3.5-3.5a.98.98 0 0 1 0-1.4c.6-.6 1.5-.6 2.1 0l2.4 2.4L17.9 6a.98.98 0 0 1 1.4 0c.6.6.6 1.5 0 2.1l-8 8c-.4.4-.9.6-1.4.6-.5 0-1-.2-1.4-.6z"/></svg>') no-repeat left center;
+  background-size: 16px;
+  padding-left: 25px;
+  margin-bottom: 8px;
+}
+.delivery-info-container .call-to-action-delivery {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #e9ecef;
+  /* 淺灰色背景 */
+  border-radius: 8px;
+}
+.delivery-info-container .call-to-action-delivery p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+.delivery-info-container .call-to-action-delivery a {
+  background-color: #FF5733;
+  /* 搶眼的橘紅色按鈕 */
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+.delivery-info-container .call-to-action-delivery a:hover {
+  background-color: #e04e2e;
+}
+
+.payment-info-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Noto Sans TC", Helvetica, Arial, sans-serif;
+}
+.payment-info-container .payment-header h1 {
+  color: #007BFF;
+  /* 海洋藍 */
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+.payment-info-container .payment-header p {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #555;
+  font-size: 1.1rem;
+}
+.payment-info-container .payment-options h2 {
+  color: #0056b3;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.payment-info-container .payment-options .payment-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.payment-info-container .payment-options .payment-methods-grid .method-card {
+  background-color: #f1f8ff;
+  /* 淺藍色背景 */
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+.payment-info-container .payment-options .payment-methods-grid .method-card .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+  color: #007BFF;
+}
+.payment-info-container .payment-options .payment-methods-grid .method-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+.payment-info-container .payment-options .payment-methods-grid .method-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+.payment-info-container .payment-options .payment-methods-grid .method-card:hover {
+  transform: translateY(-5px);
+}
+.payment-info-container .payment-options > p {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.payment-info-container .payment-learn-more {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #e9ecef;
+  /* 淺灰色背景 */
+  border-radius: 8px;
+}
+.payment-info-container .payment-learn-more p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+.payment-info-container .payment-learn-more a {
+  background-color: #FF5733;
+  /* 搶眼的橘紅色按鈕 */
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+.payment-info-container .payment-learn-more a:hover {
+  background-color: #e7aa9d;
+}
+
+.search-page-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Noto Sans TC", Helvetica, Arial, sans-serif;
+}
+.search-page-container .search-header h1 {
+  color: #007BFF;
+  /* 海洋藍 */
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+.search-page-container .search-header p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #555;
+  font-size: 1.1rem;
+}
+.search-page-container .search-bar-wrapper .search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  padding: 15px;
+  background-color: #f1f8ff;
+  /* 淺藍色背景 */
+  border-radius: 8px;
+}
+.search-page-container .search-bar-wrapper .search-form input,
+.search-page-container .search-bar-wrapper .search-form select,
+.search-page-container .search-bar-wrapper .search-form button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.search-page-container .search-bar-wrapper .search-form input {
+  flex-grow: 2;
+  /* 輸入框佔用較多空間 */
+  min-width: 200px;
+}
+.search-page-container .search-bar-wrapper .search-form select {
+  flex-grow: 1;
+}
+.search-page-container .search-bar-wrapper .search-form button {
+  flex-grow: 0;
+  background-color: #28a745;
+  /* 綠色按鈕 */
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s;
+}
+.search-page-container .search-bar-wrapper .search-form button:hover {
+  background-color: #218838;
+}
+.search-page-container .product-highlight-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.search-page-container .product-highlight-wrapper .highlight-card {
+  flex: 1;
+  background-color: #e9ecef;
+  /* 淺灰色背景 */
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border-left: 4px solid #FF5733;
+  /* 橘色強調線 */
+}
+.search-page-container .product-highlight-wrapper .highlight-card .icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.search-page-container .product-highlight-wrapper .highlight-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+.search-page-container .search-results-list h2 {
+  color: #0056b3;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+.search-page-container .search-results-list .product-item {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: #fafafa;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.search-page-container .search-results-list .product-item:hover {
+  background-color: #f1f8ff;
+}
+
+@media screen and (max-width: 550px) {
+  header div.logo {
+    margin-left: 0.5rem;
+  }
+  header div.logo img {
+    width: 15vw;
+    height: 15vw;
+  }
+  .form-container {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+  footer div.logo img {
+    width: 15vw;
+    height: 15vw;
+  }
+  footer section.links {
+    margin-top: 1rem;
+  }
+  footer section.links a img {
+    width: 10vw;
+    height: 10vw;
+  }
+}
+@media screen and (max-width: 700px) {
+  main section.second section.cards div.card div.image-container {
+    width: 40vw;
+    height: 40vw;
+  }
+  main section.second section.cards div.card div.image-container img {
+    width: 40vw;
+    height: 40vw;
+  }
+  main .contactus .contact-info-wrapper {
+    flex-direction: column;
+  }
+  main .delivery-info-container {
+    padding: 20px;
+    margin: 20px 10px;
+  }
+  main .delivery-info-container .delivery-header h1 {
+    font-size: 2rem;
+  }
+  main .payment-info-container {
+    padding: 20px;
+    margin: 20px 10px;
+  }
+  main .payment-info-container .payment-header h1 {
+    font-size: 2rem;
+  }
+  main .search-page-container {
+    padding: 20px;
+    margin: 20px 10px;
+  }
+  main .search-page-container .search-bar-wrapper .search-form {
+    flex-direction: column;
+  }
+  main .search-page-container .search-bar-wrapper .search-form input,
+  main .search-page-container .search-bar-wrapper .search-form select,
+  main .search-page-container .search-bar-wrapper .search-form button {
+    width: 100%;
+  }
+  main .search-page-container .product-highlight-wrapper {
+    flex-direction: column;
+  }
+}/*# sourceMappingURL=style.css.map */

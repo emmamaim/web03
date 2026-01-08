@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我們提供夏威夷旅游租界服務，例如：衝浪板 車子 帳篷等等。">
+    <meta name="robots" content="index,follow">
+
+    <!-- google font setting -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>夏威夷旅游租界服務 | 夏威夷最方便快速的旅游出租服務網站</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">回首頁</a></li>
+                <li><a href="login.html">會員登入</a></li>
+                <li><a href="contactus.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="aboutus">
+            <h1>關於我們 (About Us)</h1>
+            <hr>
+            <h2>Aloha！歡迎來到我們的夏威夷旅遊租借服務網站！</h2>
+            <p>我們是一間根植於夏威夷、充滿「阿羅哈精神 (Aloha Spirit)」的在地公司，致力於為每位來訪的旅客提供最優質的旅遊裝備租借服務，確保您在夏威夷群島的度假體驗輕鬆無負擔，並創造一生難忘的美好回憶。</p>
+
+            <h2>我們的特色</h2>
+            <ul>
+                <li>
+                    <strong>在地專業與經驗</strong>：我們對夏威夷的每個島嶼、每片海灘都瞭如指掌。憑藉多年的在地服務經驗，我們能提供最符合您需求的建議與裝備。
+                </li>
+                <li>
+                    <strong>多樣化商品選擇</strong>：無論您需要的是浮潛面罩、衝浪板、沙灘椅傘、嬰兒用品還是露營裝備，我們提供超過數千種商品供您選擇，且所有商品都經過嚴格的品質篩檢與維護。
+                </li>
+                <li>
+                    <strong>便捷的運送服務</strong>：我們理解您寶貴的度假時間，因此提供快速、可靠的「送達加取回」服務。您只需在網站輕鬆下訂，我們便會將裝備直接送至您的飯店、民宿或指定地點，省去您舟車勞頓的麻煩。
+                </li>
+                <li>
+                    <strong>彈性的租借方案</strong>：我們提供多種租期選擇，從單日租借到長期租賃，彈性配合您的行程安排。
+                </li>
+                <li>
+                    <strong>貼心客戶服務</strong>：我們的團隊隨時準備好為您解答疑問、提供協助，確保您從預訂到歸還的過程順暢無憂。
+                </li>
+            </ul>
+
+            <p>
+                讓您的行李更輕便，讓您的夏威夷之旅更精彩！立即瀏覽我們的商品頁面，開始規劃您的完美假期吧！
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="links">
+            <a href="https://www.facebook.com/?locale=zh_TW"><img src="./Icons/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="./Icons/instagram.svg" alt="instagram"></a>
+            <a href="https://x.com/"><img src="./Icons/twitter.svg" alt="twitter"></a>
+            <a href="https://www.youtube.com/"><img src="./Icons/youtube.svg" alt="youtube"></a>
+        </section>
+    </footer>
+</body>
+<script>
+    let header = document.querySelector("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY != 0) {
+            header.style.boxShadow = "3px 3px 5px 1px #757474";
+        } else {
+            header.style.boxShadow = "none";
+        }
+    })
+
+</script>
+
+</html>

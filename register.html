@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我們提供夏威夷旅游租界服務，例如：衝浪板 車子 帳篷等等。">
+    <meta name="robots" content="index,follow">
+
+    <!-- google font setting -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>夏威夷旅游租界服務 | 夏威夷最方便快速的旅游出租服務網站</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">回首頁</a></li>
+                <li><a href="login.html">會員登入</a></li>
+                <li><a href="contactus.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="form-container">
+            <h1>會員註冊</h1>
+            <!-- 注意: form action 需要指向您的後端處理程式 -->
+            <form action="/register" method="POST">
+                <label for="name">您的姓名:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email 帳號:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">設定密碼:</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="confirm-password">確認密碼:</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+
+                <button type="submit">創建帳號</button>
+            </form>
+            <div class="switch-form-link">
+                已經有帳號了？請前往 <a href="login.html">登入頁面</a>。
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo">
+            <h1>夏威夷旅游租界服務</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contactus.html">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="links">
+            <a href="https://www.facebook.com/?locale=zh_TW"><img src="./Icons/facebook.svg" alt="facebook"></a>
+            <a href="https://www.instagram.com/"><img src="./Icons/instagram.svg" alt="instagram"></a>
+            <a href="https://x.com/"><img src="./Icons/twitter.svg" alt="twitter"></a>
+            <a href="https://www.youtube.com/"><img src="./Icons/youtube.svg" alt="youtube"></a>
+        </section>
+    </footer>
+</body>
+<script>
+    let header = document.querySelector("header");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY != 0) {
+            header.style.boxShadow = "3px 3px 5px 1px #757474";
+        } else {
+            header.style.boxShadow = "none";
+        }
+    })
+
+</script>
+
+</html>
